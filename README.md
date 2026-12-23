@@ -15,12 +15,12 @@ Local X (Twitter) multi-account API controller, `systemd` timer scheduler, and Z
 | --- | --- | --- | --- |
 | `127.0.0.1:8152` | 0 (`node:http` stdlib only) | 6 (`/health` + 5 `/api/*`) | 5 (`9a 12p 3p 6p 9p`) |
 
-> Walkthrough: [public/assets/zoth-x-connector-walkthrough.mp4](public/assets/zoth-x-connector-walkthrough.mp4) — also embedded in the local UI at `http://127.0.0.1:8152`. Studio route: `https://zoth.nullai.tech/tools/zoth-x-connector`.
+> Walkthrough: [public/assets/zoth-x-connector-walkthrough.mp4](public/assets/zoth-x-connector-walkthrough.mp4) — also embedded in the local UI at `http://127.0.0.1:8152`. Studio route: `https://zoth.tech/tools/zoth-x-connector`.
 
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-x-connector.git && cd zoth-x-connector
+git clone https://github.com/NullAITech/zoth-x-connector.git && cd zoth-x-connector
 node server.mjs                      # workstation on http://127.0.0.1:8152 (or: zoth-x-connector)
 zoth-x-connector --status            # timer state, Vault readiness, tracked handles
 zoth-x-connector --json              # same telemetry as JSON
